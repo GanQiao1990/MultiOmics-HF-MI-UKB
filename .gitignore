@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local analysis outputs and controlled data — never commit
+results/
+exports/
+data/
+*.parquet
+*.feather
+*.h5ad
+*.vcf
+*.vcf.gz
+*.bcf
+*.bed
+*.bim
+*.fam
+*.tsv.gz
+*.csv
+*.xlsx
+
+# OS/editor
+.DS_Store
+*.swp
