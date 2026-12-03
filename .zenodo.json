@@ -1,0 +1,59 @@
+{
+  "title": "MultiOmics-HF-MI-UKB: analysis code for plasma protein and metabolic marker contributions to heart failure and myocardial infarction diagnoses in UK Biobank",
+  "upload_type": "software",
+  "description": "Scripted, hash-logged analysis pipeline accompanying the manuscript \"Plasma Protein and Metabolic Marker Contributions to Heart Failure and Myocardial Infarction Diagnoses in UK Biobank: A Multi-Omics Analysis\" (submitted to iMeta). Contains feature manifests, parameter files, per-table provenance (input hashes, software versions, seeds), and the end-to-end scripts reproducing all headline metrics: four-class LightGBM classification, paired-bootstrap modality increments and equivalence testing, TreeSHAP attribution, endpoint-matched BLISS-PWAS, coloc/MR analyses, and AlphaGenome variant annotation. Individual-level UK Biobank data are controlled-access (Application 198575) and are NOT included; the code operates on the exported aggregate tables described in the manuscript.",
+  "creators": [
+    {
+      "name": "Qiao, Gan",
+      "affiliation": "Department of Pharmacology, School of Pharmacy, Southwest Medical University, Luzhou, Sichuan, China",
+      "orcid": "0000-0001-5361-6923"
+    },
+    {
+      "name": "Liu, Minghua",
+      "affiliation": "Department of Pharmacology, School of Pharmacy, Southwest Medical University, Luzhou, Sichuan, China",
+      "orcid": "0000-0001-6147-0565"
+    },
+    {
+      "name": "Liang, Sicheng",
+      "affiliation": "Department of Gastroenterology, The Affiliated Hospital of Southwest Medical University, Luzhou, Sichuan, China",
+      "orcid": "0000-0002-1191-1323"
+    },
+    {
+      "name": "Luo, Jiesi",
+      "affiliation": "School of Basic Medical Science, Southwest Medical University, Luzhou, Sichuan, China",
+      "orcid": "0000-0002-1199-7024"
+    },
+    {
+      "name": "Zhang, Chunxiang",
+      "affiliation": "Department of Cardiology, The Affiliated Hospital of Southwest Medical University, Luzhou, Sichuan, China",
+      "orcid": "0000-0003-3308-0265"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "UK Biobank",
+    "proteomics",
+    "Olink",
+    "NMR metabolomics",
+    "heart failure",
+    "myocardial infarction",
+    "LightGBM",
+    "SHAP",
+    "equivalence testing",
+    "PWAS",
+    "colocalization",
+    "Mendelian randomization",
+    "AlphaGenome",
+    "multi-omics"
+  ],
+  "version": "v1.0.0",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/GanQiao1990/MultiOmics-HF-MI-UKB",
+      "relation": "isSupplementTo",
+      "resource_type": "software",
+      "scheme": "url"
+    }
+  ],
+  "notes": "Corresponding author: Chunxiang Zhang (zhangchx999@163.com). UK Biobank Application 198575; no participant-level data are redistributable. Funding: NSFC U23A20398; Chronic Disease Major Program 2024ZD0537707; Sichuan Provincial S&T Program 2025YFRG0005 and 2026JDDJ0008; Luzhou Government-SWMU Sci-Tech Climbing Program 2025LZXNYDPD01; Affiliated Hospital Discipline Cluster Program XKQ20260904A."
+}

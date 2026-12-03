@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "Integrated Multi-Omics Analysis of Cardiovascular Disease"
+abstract: "An integrated framework connecting genomic variation, genetically predicted proteomic regulation, and metabolomic phenotypes for cardiovascular disease research using UK Biobank data."
+authors:
+  - family-names: "Multi-Omics CVD Analysis Team"
+    affiliation: "UK Biobank Research Analysis Platform"
+repository-code: "https://github.com/yourusername/integrated_reportv2"
+url: "https://github.com/yourusername/integrated_reportv2"
+license: MIT
+version: 2.0.0
+date-released: 2026-01-31
+keywords:
+  - cardiovascular disease
+  - multi-omics
+  - proteomics
+  - metabolomics
+  - PWAS
+  - UK Biobank
+  - machine learning
+  - BLISS
+  - NMR metabolomics
+  - Olink proteomics
+references:
+  - type: article
+    title: "Integrated Multi-Omics Analysis of Cardiovascular Disease: From Cross-Ancestry Proteomic Targets to Metabolomic Risk Prediction"
+    authors:
+      - family-names: "Multi-Omics CVD Analysis Team"
+    year: 2026
+    notes: "Manuscript in preparation"
