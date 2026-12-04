@@ -1,31 +1,35 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
 type: software
-title: "Integrated Multi-Omics Analysis of Cardiovascular Disease"
-abstract: "An integrated framework connecting genomic variation, genetically predicted proteomic regulation, and metabolomic phenotypes for cardiovascular disease research using UK Biobank data."
+title: "MultiOmics-HF-MI-UKB"
+abstract: "Curated analysis code for disentangling plasma proteomic, metabolomic and genetic evidence layers in heart failure and myocardial infarction using UK Biobank data."
 authors:
-  - family-names: "Multi-Omics CVD Analysis Team"
-    affiliation: "UK Biobank Research Analysis Platform"
-repository-code: "https://github.com/yourusername/integrated_reportv2"
-url: "https://github.com/yourusername/integrated_reportv2"
+  - family-names: "Qiao"
+    given-names: "Gan"
+    orcid: "https://orcid.org/0000-0001-5361-6923"
+  - family-names: "Liu"
+    given-names: "Minghua"
+    orcid: "https://orcid.org/0000-0001-6147-0565"
+  - family-names: "Liang"
+    given-names: "Sicheng"
+    orcid: "https://orcid.org/0000-0002-1191-1323"
+  - family-names: "Luo"
+    given-names: "Jiesi"
+    orcid: "https://orcid.org/0000-0002-1199-7024"
+  - family-names: "Zhang"
+    given-names: "Chunxiang"
+    orcid: "https://orcid.org/0000-0003-3308-0265"
+repository-code: "https://github.com/GanQiao1990/MultiOmics-HF-MI-UKB"
+url: "https://github.com/GanQiao1990/MultiOmics-HF-MI-UKB"
 license: MIT
-version: 2.0.0
-date-released: 2026-01-31
+version: 1.0.1
+date-released: 2026-12-04
 keywords:
-  - cardiovascular disease
-  - multi-omics
+  - UK Biobank
   - proteomics
   - metabolomics
-  - PWAS
-  - UK Biobank
+  - heart failure
+  - myocardial infarction
+  - multi-omics
   - machine learning
-  - BLISS
-  - NMR metabolomics
-  - Olink proteomics
-references:
-  - type: article
-    title: "Integrated Multi-Omics Analysis of Cardiovascular Disease: From Cross-Ancestry Proteomic Targets to Metabolomic Risk Prediction"
-    authors:
-      - family-names: "Multi-Omics CVD Analysis Team"
-    year: 2026
-    notes: "Manuscript in preparation"
+  - Mendelian randomization

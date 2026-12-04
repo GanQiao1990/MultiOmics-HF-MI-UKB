@@ -6,7 +6,7 @@ Core analysis code for the manuscript:
 
 ## Scope of this repository
 
-This repository contains the **18 core analysis scripts** implementing the central analyses reported in the main text and Supplementary Tables. It is a transparency/review package assembled from the controlled analysis environment on 2026-11-27.
+This repository contains the curated analysis scripts implementing the central analyses reported in the main text and Supplementary Tables. It is a transparency/review package assembled from the controlled analysis environment on 2026-11-27.
 
 These scripts are **not standalone runnable**. They expect the controlled UK Biobank analysis environment, exported aggregate tables, assay manifests, reference panels, and local pipeline artifacts. **No participant-level UK Biobank data, participant IDs, restricted matrices, or controlled exports are included or may be committed.**
 
@@ -64,5 +64,5 @@ Individual-level UK Biobank data are controlled-access and were analyzed under a
 ## Release status
 
 - Current visibility: public.
-- Version-matched release: `v1.0.0`.
+- Version-matched release: `v1.0.1`.
 - Zenodo archival DOI: not yet minted; the GitHub release is the authoritative code archive for the current submission.
