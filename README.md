@@ -2,11 +2,11 @@
 
 Core analysis code for the manuscript:
 
-**Plasma Protein and Metabolic Marker Contributions to Heart Failure and Myocardial Infarction Diagnoses in UK Biobank: A Multi-Omics Analysis**
+**Disentangling Plasma Proteomic, Metabolomic and Genetic Evidence Layers in Heart Failure and Myocardial Infarction**
 
 ## Scope of this repository
 
-This repository currently contains the **18 core analysis scripts** implementing the analyses reported in the main text and Supplementary Tables. It is a transparency/review package assembled from the submission staging tree on 2026-11-27.
+This repository contains the **18 core analysis scripts** implementing the central analyses reported in the main text and Supplementary Tables. It is a transparency/review package assembled from the controlled analysis environment on 2026-11-27.
 
 These scripts are **not standalone runnable**. They expect the controlled UK Biobank analysis environment, exported aggregate tables, assay manifests, reference panels, and local pipeline artifacts. **No participant-level UK Biobank data, participant IDs, restricted matrices, or controlled exports are included or may be committed.**
 
@@ -63,6 +63,6 @@ Individual-level UK Biobank data are controlled-access and were analyzed under a
 
 ## Release status
 
-- Current visibility: private preparation repository.
-- Planned release tag: `v1.0.0` after author approval.
-- Zenodo archival DOI: pending; do not cite a DOI until it has been minted and backfilled into the manuscript.
+- Current visibility: public.
+- Version-matched release: `v1.0.0`.
+- Zenodo archival DOI: not yet minted; the GitHub release is the authoritative code archive for the current submission.
